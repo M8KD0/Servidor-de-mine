@@ -1,2 +1,2 @@
 # Servidor-de-mine
-Minezin
+
